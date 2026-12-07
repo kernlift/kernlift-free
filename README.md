@@ -2,6 +2,11 @@
 
 An MIT-licensed TanStack Start SaaS starter with a customer workspace and an administration console. It runs on Node.js and SQLite. Customers can register, edit their profile, open and reply to tickets, and upload private files to S3-compatible storage. Administrators can manage accounts, roles, support requests, provider settings and audit records.
 
+- **Full SaaS Foundation**: [Kernlift](https://kernlift.dev/) — TanStack Start SaaS starter with multi-provider payments (Stripe, Creem, WeChat Pay, Alipay), credit ledgers, AI channels, Cloudflare D1/R2, and PostgreSQL.
+- **Documentation**: [kernlift.dev/docs](https://kernlift.dev/docs) — Architecture, customization, and deployment guides (EN / 中文).
+- **AI Website Builder**: [Kernlift Studio](https://studio.kernlift.dev/) — Describe a business or paste an existing URL to preview and publish a live bilingual website in minutes.
+- **Live Demo**: [demo.kernlift.dev](https://demo.kernlift.dev/) — Interactive read-only preview of the full platform.
+
 ## Run locally
 
 Use Node.js 22.16 or later and pnpm 10.
